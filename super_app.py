@@ -1,5 +1,5 @@
-
-
+import os
+os.environ["PYTHONIOENCODING"] = "utf-8"
 import streamlit as st
 from openai import OpenAI
 
